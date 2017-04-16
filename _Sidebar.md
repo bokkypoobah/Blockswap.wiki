@@ -7,7 +7,7 @@ Blockswap Tokens
 
 [Ethereum Wallets](Ethereum-Wallets)
 * [Watching Token Contract](Ethereum-Wallets#Watching-Token-Contract)
-* [Watching Token](Ethereum-Wallets#Watching Token)
-* [Checking Token Balance](Ethereum-Wallets#Checking Token Balance)
-* [Transferring Tokens](Ethereum-Wallets#Transferring Tokens)
-* [Moving Tokens To Waves](Ethereum-Wallets#Moving Tokens To Waves)
+* [Watching Token](Ethereum-Wallets#Watching-Token)
+* [Checking Your Token Balance](Ethereum-Wallets#Checking-Your-Token-Balance)
+* [Transferring Your Tokens](Ethereum-Wallets#Transferring-Your-Tokens)
+* [Moving Your Tokens To Waves](Ethereum-Wallets#Moving-Your-Tokens-To-Waves)

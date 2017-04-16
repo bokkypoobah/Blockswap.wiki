@@ -12,14 +12,53 @@ This page contains the information required to interact with the Blockswap token
 
 <hr />
 
-
 **Table of contents**
 
 * [Watching Token Contract](#Watching-Token-Contract)
-* [Watching Token](#Watching Token)
-* [Checking Token Balance](#Checking Token Balance)
-* [Transferring Tokens](#Transferring Tokens)
-* [Moving Tokens To Waves](#Moving Tokens To Waves)
+* [Watching Token](#Watching-Token)
+* [Checking Your Token Balance](#Checking-Your-Token-Balance)
+* [Transferring Your Tokens](#Transferring-Your-Tokens)
+* [Moving Your Tokens To Waves](#Moving-Your-Tokens-To-Waves)
+
+<br />
+
+<hr />
+
+## Watching Token Contract
+
+<br />
+
+<hr />
+
+## Watching Token
+
+<br />
+
+<hr />
+
+## Checking Your Token Balance
+
+<br />
+
+<hr />
+
+## Transferring Your Tokens
+
+<br />
+
+<hr />
+
+## Moving Your Tokens To Waves
+
+<br />
+
+<hr />
+
+
+
+
+
+
 
 
 * [Token Contract Information](#token-contract-information)

@@ -1,8 +1,3 @@
-<link rel="stylesheet" href="http://yui.yahooapis.com/pure/0.6.0/pure-min.css">
-<style>
-.smaller-font { font-size:14px } 
-</style>
-
 Welcome to the Blockswap wiki!
 
 This wiki contains the information about the dual blockchain tokens that can be swapped from the Waves blockchain to the Ethereum blockchain and back.
@@ -13,13 +8,9 @@ This wiki contains the information about the dual blockchain tokens that can be 
 
 The list of tokens can be swapped between the Waves and Ethereum blockchains are listed below:
 
-
-
-.pure-table.pure-table-bordered.pure-table-striped.smaller-font[
 Code <br /> Name | Ethereum Address <br /> Waves Asset Id | Decimal <br /> Places | Total Supply | Notes
 :--------------- |:-------------------------------------- | ---------------------:| ------------:| -----
-[INC](INC-%E2%80%90-Incent) <br /> Incent | [0x3ff8c78e266395d08f41ef1631391f0050d48081](https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081) <br /> [FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof](http://wavesexplorer.com/tx/FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof) | 8 | 46,016,625 | 
-]
+[INC](INC-%E2%80%90-Incent) <br /> Incent | [0x3ff8c78e...](https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081) <br /> [FLbGXzrp...](http://wavesexplorer.com/tx/FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof) | 8 | 46,016,625 | 
 
 This information is in the process of being documented.
 

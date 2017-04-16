@@ -162,7 +162,7 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 
 ### Transfer Your Tokens In Ethereum Wallet / Mist
 
-[Watch Token](#watch-token), then:
+[Watch Token Contract](#watch-token-contract), then:
 
 * Select the **CONTRACTS** tab on the top right
 * Select the token contract you have watched.
@@ -184,7 +184,7 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 
 ### Move Your Tokens To Waves In Ethereum Wallet / Mist
 
-[Watch Token](#watch-token), then:
+[Watch Token Contract](#watch-token-contract), then:
 
 * Select the **CONTRACTS** tab on the top right
 * Select the token contract you have watched.

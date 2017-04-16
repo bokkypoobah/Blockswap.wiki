@@ -11,11 +11,40 @@ This page contains the information required to interact with the Blockswap token
 
 **Table of contents**
 
+* [The Wallets](Ethereum-Wallets#the-wallets)
 * [Watching Token Contract](#watching-token-contract)
 * [Watching Token](#watching-token)
 * [Checking Your Token Balance](#checking-your-token-balance)
 * [Transferring Your Tokens](#transferring-your-tokens)
 * [Moving Your Tokens To Waves](#moving-your-tokens-to-waves)
+
+<br />
+
+<hr />
+
+## The Wallets
+
+### Ethereum Wallet / Mist
+
+Installation URL: https://github.com/ethereum/mist/releases
+
+Ethereum Wallet is a Dapp (decentralised application) running within the Mist browser. You can download the Ethereum Wallet or Mist. If you download Ethereum Wallet, you can start it in Mist mode by adding the command line parameter `--mode mist`.
+
+Ethereum Wallet using `geth`, the Go-Ethereum node client to communicate with the Ethereum network. It will automatically download, install and run `geth`. Alternatively, you can download `geth` from https://github.com/ethereum/go-ethereum/releases and manually start `geth`. When you have manually started `geth`, Ethereum Wallet will find this instance and use it to communicate to the Ethereum network.
+
+If you find that your Ethereum Wallet / Mist is synching very slowly, see [Ethereum Wallet Syncing Problems](https://theethereum.wiki/w/index.php/Ethereum_Wallet_Syncing_Problems).
+
+<br />
+
+### Parity
+
+Installation URL: https://parity.io/parity.html
+
+<br />
+
+## MyEtherWallet
+
+Web URL: https://www.myetherwallet.com
 
 <br />
 

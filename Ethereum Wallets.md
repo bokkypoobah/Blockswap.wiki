@@ -28,6 +28,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
 * [Transfer Your Tokens](#transfer-your-tokens)
   * [Transfer Your Tokens In Ethereum Wallet / Mist](#transfer-your-tokens-in-ethereum-wallet--mist)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
+  * [Move Your Tokens To Waves In Ethereum Wallet / Mist](#move-your-tokens-to-waves-in-ethereum-wallet--mist)
 
 <br />
 

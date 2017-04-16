@@ -82,6 +82,9 @@ Watch your token contract in your wallet by entering your token contract address
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchContract.png)
 
+Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a natural number, so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchContractBalanceOfAndFunctions.png)
 
 <br />
 
@@ -90,6 +93,14 @@ Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) toke
 ## Watch Token
 
 Watch your token in your wallet by entering your token address in your wallet. This information is provided for each of the tokens listed in the menu to the right.
+
+<br />
+
+### Watch Token In Ethereum Wallet / Mist
+
+* Select the **CONTRACTS** tab on the top right
+* Scroll down and click on **WATCH TOKEN**
+ 
 
 <br />
 

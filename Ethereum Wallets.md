@@ -138,7 +138,7 @@ You can then enter your account address in the Filter By field and clicking on t
 
 ### Check Your Token Balance In Ethereum Wallet / Mist
 
-Once you [Watch Token](#watch-token), your token balance will be shown next to your account as follows:
+Once you [Watch Token](#watch-token), your token balance will be shown next to your account in the **WALLETS** tab as follows:
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletAccountTokenBalance.png)
 

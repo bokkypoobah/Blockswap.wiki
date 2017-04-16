@@ -6,6 +6,7 @@ Blockswap Tokens
 * [WCT ‐ Waves Community Token](WCT-%E2%80%90-Waves-Community-Token)
 
 [Ethereum Wallets](Ethereum-Wallets)
+* [The Wallets](Ethereum-Wallets#the-wallets)
 * [Watching Token Contract](Ethereum-Wallets#watching-token-contract)
 * [Watching Token](Ethereum-Wallets#watching-token)
 * [Checking Your Token Balance](Ethereum-Wallets#checking-your-token-balance)

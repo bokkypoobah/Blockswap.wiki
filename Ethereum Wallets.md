@@ -78,6 +78,7 @@ Watch your token contract in your wallet by entering your token contract address
 * Enter the token *contract name* in the **CONTRACT NAME** field
 * Enter the token *contract address* in the **CONTRACT ADDRESS** field
 * Enter the token's *Application Binary Interface* in the box under the **JSON INTERFACE** label
+* Click **OK**
 
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchContract.png)
@@ -99,8 +100,12 @@ Watch your token in your wallet by entering your token address in your wallet. T
 ### Watch Token In Ethereum Wallet / Mist
 
 * Select the **CONTRACTS** tab on the top right
-* Scroll down and click on **WATCH TOKEN**
+* Scroll down to the bottom of the screen and click on **WATCH TOKEN**
+* Enter the token *contract address* in the **TOKEN CONTRACT ADDRESS** field
+* Click **OK**
  
+Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token:
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchToken.png)
 
 <br />
 

@@ -1,12 +1,9 @@
-Ethereum Wallets
-
 The main Ethereum wallets are:
-* Ethereum Wallet (which is a single decentralised application running in Mist)
-* Mist
+* Ethereum Wallet / Mist
 * Parity
 * MyEtherWallet
 
-This page contains the information required to interact with the Blockswap tokens.
+This page contains the information required to interact with the Blockswap tokens with your wallets listed above.
 
 <br />
 

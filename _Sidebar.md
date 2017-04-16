@@ -6,6 +6,6 @@ Blockswap Tokens
 * [WCT ‐ Waves Community Token](WCT-%E2%80%90-Waves-Community-Token)
 
 Wallets
-* [Ethereum Wallet](ethereum-wallet)
-* [Parity](parity)
-* [MyEtherWallet](myetherwallet)
+* [Ethereum Wallet / Mist](Ethereum-Wallet---Mist)
+* [Parity](Parity)
+* [MyEtherWallet](MyEtherWallet)

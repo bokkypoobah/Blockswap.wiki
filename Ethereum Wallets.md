@@ -17,6 +17,7 @@ See [Accounts, Addresses, Public And Private Keys, And Tokens](https://theethere
 
 * [The Wallets](Ethereum-Wallets#the-wallets)
 * [Watch Token Contract](#watch-token-contract)
+  * [Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist)
 * [Watch Token](#watch-token)
 * [Check Your Token Balance](#check-your-token-balance)
 * [Transfer Your Tokens](#transfer-your-tokens)

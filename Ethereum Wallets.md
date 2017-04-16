@@ -16,11 +16,11 @@ See [Accounts, Addresses, Public And Private Keys, And Tokens](https://theethere
 **Table of contents**
 
 * [The Wallets](Ethereum-Wallets#the-wallets)
-* [Watching Token Contract](#watching-token-contract)
-* [Watching Token](#watching-token)
-* [Checking Your Token Balance](#checking-your-token-balance)
-* [Transferring Your Tokens](#transferring-your-tokens)
-* [Moving Your Tokens To Waves](#moving-your-tokens-to-waves)
+* [Watch Token Contract](#watch-token-contract)
+* [Watch Token](#watch-token)
+* [Check Your Token Balance](#check-your-token-balance)
+* [Transfer Your Tokens](#transfer-your-tokens)
+* [Move Your Tokens To Waves](#move-your-tokens-to-waves)
 
 <br />
 
@@ -64,31 +64,43 @@ MyEtherWallet is a client-side JavaScript web wallet. There is no syncing requir
 
 <hr />
 
-## Watching Token Contract
+## Watch Token Contract
+
+Watch your token contract in your wallet by entering your token contract address and the token Application Binary Interface. This information is provided for each of the tokens listed in the menu to the right.
 
 <br />
 
 <hr />
 
-## Watching Token
+## Watch Token
+
+Watch your token in your wallet by entering your token address in your wallet. This information is provided for each of the tokens listed in the menu to the right.
 
 <br />
 
 <hr />
 
-## Checking Your Token Balance
+## Check Your Token Balance
+
+### EtherScan.io
+
+You can view your token balance by entering your token contract address in https://etherscan.io/token-search then clicking on the Search button. Then click on the token address listed. You can then enter your account address in the Filter By field and clicking on the Apply button.
+
+### Ethereum Wallet / Mist, Parity and MyEtherWallet
+
+Once you Watch Token 
 
 <br />
 
 <hr />
 
-## Transferring Your Tokens
+## Transfer Your Tokens
 
 <br />
 
 <hr />
 
-## Moving Your Tokens To Waves
+## Move Your Tokens To Waves
 
 <br />
 

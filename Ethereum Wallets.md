@@ -79,7 +79,7 @@ Watch your token contract in your wallet by entering your token contract address
 * Enter the token's *Application Binary Interface* in the box under the **JSON INTERFACE** label
 
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
-![](INCWatchContract.png)
+![](image/INCWatchContract.png)
 
 
 <br />

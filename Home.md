@@ -8,9 +8,9 @@ This wiki contains the information about the dual blockchain tokens that can be 
 
 The list of tokens can be swapped between the Waves and Ethereum blockchains are listed below:
 
-Code | Name | Ethereum Address | Waves Asset Id | Decimal Places | Notes
----- | ---- | ---------------- | -------------- | -------------- | -----
-INC  | Incent | [0x3ff8c78e266395d08f41ef1631391f0050d48081](https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081) | [`FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof`](http://wavesexplorer.com/tx/FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof) | 8 | 
+Code | Name | Ethereum Address <br /> Waves Asset Id | Decimal Places | Notes
+---- | ---- | -------------------------------- | -------------- | -----
+INC  | Incent | [0x3ff8c78e266395d08f41ef1631391f0050d48081](https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081) <br /> [FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof](http://wavesexplorer.com/tx/FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof) | 8 | 
 
 
 This information is in the process of being documented.

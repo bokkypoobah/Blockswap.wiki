@@ -12,7 +12,7 @@
 * Symbol: `RBX`
 * Name: `Ripto Bux`
 * Ethereum address: [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
-* Ethereum token explorer: https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af
+* Ethereum token explorer: [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
 * Decimal places: `8`
 * Total supply: `1,000,000,000`
 * Application Binary Interface

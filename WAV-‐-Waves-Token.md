@@ -12,7 +12,7 @@
 * Symbol: `WAV`
 * Name: `Waves Token`
 * Ethereum address: [0xe57a41170f18fab3248d623f06bd92b32260fae2](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2)
-* Ethereum token explorer: https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2
+* Ethereum token explorer: [0xe57a41170f18fab3248d623f06bd92b32260fae2](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2)
 * Decimal places: `8`
 * Total supply: `100,000,000`
 * Application Binary Interface

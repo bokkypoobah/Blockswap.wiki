@@ -16,15 +16,10 @@ Code <br /> Name | Ethereum Address <br /> Waves Asset Id | Decimal <br /> Place
 [WBC ‐ Waves Bitcoin Token](WBC-%E2%80%90-Waves-Bitcoin-Token) | [0x6f4024e5...](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204) <br /> [8LQW8f7P...](http://wavesexplorer.com/tx/8LQW8f7P5d5PZM7GtZEBgaqRPGSzS3DfPuiXrURJ4AJS) | 8 | 21,000,000 | 
 [WCT ‐ Waves Community Token](WCT-%E2%80%90-Waves-Community-Token) | [0x9453be6F...](https://etherscan.io/token/0x9453be6Fd512C7d4C97658F856c863BDc88496f3) <br /> [DHgwrRvV...](http://wavesexplorer.com/tx/DHgwrRvVyqJsepd32YbBqUeDH4GJ1N984X8QoekjgH8J) | 2 | 10,000,000 |
 
+Instructions using different [Ethereum Wallets](Ethereum-Wallets) are provided to:
 
-This information is in the process of being documented.
-
-* [INC ‐ Incent](INC-%E2%80%90-Incent)
-* [RBX ‐ Ripto Bux](RBX-%E2%80%90-Ripto-Bux)
-* [WAV ‐ Waves Token](WAV-%E2%80%90-Waves-Token)
-* [WBC ‐ Waves Bitcoin Token](WBC-%E2%80%90-Waves-Bitcoin-Token)
-* [WCT ‐ Waves Community Token](WCT-%E2%80%90-Waves-Community-Token)
-
-
-
-&#x1f517;
+* [Watch Token Contract](Ethereum-Wallets#watch-token-contract)
+* [Watch Token](Ethereum-Wallets#watch-token)
+* [Check Your Token Balance](Ethereum-Wallets#check-your-token-balance)
+* [Transfer Your Tokens](Ethereum-Wallets#transfer-your-tokens)
+* [Move Your Tokens To Waves](Ethereum-Wallets#move-your-tokens-to-waves)

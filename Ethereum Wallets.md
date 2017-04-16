@@ -5,6 +5,8 @@ The main Ethereum wallets are:
 
 This page contains the information required to interact with the Blockswap tokens with your wallets listed above.
 
+If you would like to use a hardware wallet, consider the Ledger Nano S which integrates with Ethereum Wallet / Mist and MyEtherWallet. The Ledger Nano S also integrates with Parity, but currently only allows access to the first derived account. For further information see [Using The Ledger Nano S With MyEtherWallet, Go Ethereum and Parity, Without Chrome](https://www.bokconsulting.com.au/blog/using-the-ledger-nano-s-with-myetherwallet-go-ethereum-and-parity-without-chrome/).
+
 <br />
 
 <hr />

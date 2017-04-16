@@ -1,0 +1,1 @@
+Ethereum Wallet / Mist Information

@@ -88,7 +88,7 @@ You can view your token balance by entering your token contract address in https
 
 ### Ethereum Wallet / Mist, Parity and MyEtherWallet
 
-Once you Watch Token 
+Once you [Watch Token](#watch-token), your token balance will be shown next to your account.
 
 <br />
 
@@ -96,11 +96,15 @@ Once you Watch Token
 
 ## Transfer Your Tokens
 
+[Watch Token Contract](#watch-token-contract), then select the token contract. Select the "Transfer" function. Enter the address you want to transfer your tokens to, and the amount of tokens you want to transfer. Then authorise your transaction.
+
 <br />
 
 <hr />
 
 ## Move Your Tokens To Waves
+
+[Watch Token Contract](#watch-token-contract), then select the token contract. Select the "Move To Waves" function. Enter the amount of tokens you want to move and authorise your transaction.
 
 <br />
 

@@ -74,9 +74,9 @@ Watch your token contract in your wallet by entering your token contract address
 
 * Select the **CONTRACTS** tab on the top right
 * Scroll down and click on **WATCH CONTRACT**
-* Enter the token contract name in the **CONTRACT NAME** field
-* Enter the token contract address in the **CONTRACT ADDRESS** field
-* Enter the token's Application Binary Interface in the box under the **JSON INTERFACE** label
+* Enter the token *contract name* in the **CONTRACT NAME** field
+* Enter the token *contract address* in the **CONTRACT ADDRESS** field
+* Enter the token's *Application Binary Interface* in the box under the **JSON INTERFACE** label
 
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 

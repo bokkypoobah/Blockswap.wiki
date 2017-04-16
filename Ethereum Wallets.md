@@ -161,6 +161,8 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 
 ### Transfer Your Tokens In Ethereum Wallet / Mist
 
+[Watch Token](#watch-token), then:
+
 * Select the **CONTRACTS** tab on the top right
 * Select the token contract you have watched.
 * Select the *Transfer* function under the **Select function** field
@@ -168,7 +170,6 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 * Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}.
 * Select the *source account* under the **Execute from** field
 * Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount.
-Once you [Watch Token](#watch-token), your token balance will be shown next to your account in the **WALLETS** tab as follows:
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCTransfer.png)
 
@@ -179,3 +180,17 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 ## Move Your Tokens To Waves
 
 [Watch Token Contract](#watch-token-contract), then select the token contract. Select the "Move To Waves" function. Enter the amount of tokens you want to move and authorise your transaction.
+
+### Move Your Tokens To Waves In Ethereum Wallet / Mist
+
+[Watch Token](#watch-token), then:
+
+* Select the **CONTRACTS** tab on the top right
+* Select the token contract you have watched.
+* Select the *Move To Waves* function under the **Select function** field
+* Enter the *destination waves address* under the **Waves address** field
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}.
+* Select the *source account* under the **Execute from** field
+* Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount.
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCMoveToWaves.png)

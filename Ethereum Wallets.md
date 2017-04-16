@@ -21,7 +21,7 @@ See [Accounts, Addresses, Public And Private Keys, And Tokens](https://theethere
 * [Watch Token](#watch-token)
 * [Check Your Token Balance](#check-your-token-balance)
   * [Check Your Token Balance On EtherScan.io](#check-your-token-balance-on-etherscanio)
-  * [Check Your Token Balance In Ethereum Wallet / Mist]()
+  * [Check Your Token Balance In Ethereum Wallet / Mist](#check-your-token-balance-in-ethereum-wallet--mist)
 * [Transfer Your Tokens](#transfer-your-tokens)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
 

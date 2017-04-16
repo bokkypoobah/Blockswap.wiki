@@ -1,11 +1,6 @@
 **Table of contents**
 
 * [Token Contract Information](#token-contract-information)
-* [How To Watch The Token Contract In Ethereum Wallet / Mist](#how-to-watch-the-token-contract-in-ethereum-wallet--mist)
-* [How To Watch The Token In Ethereum Wallet / Mist](#how-to-watch-the-token-in-ethereum-wallet--mist)
-* [How To Check Your Token Balance In Ethereum Wallet / Mist](#how-to-check-your-token-balance-in-ethereum-wallet--mist)
-* [How To Transfer Your Tokens In Ethereum Wallet / Mist](#how-to-transfer-your-tokens-in-ethereum-wallet--mist)
-* [How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist](#how-to-move-your-tokens-to-the-waves-blockchain-in-ethereum-wallet--mist)
 * [The Token Contract Source Code](#the-token-contract-source-code)
 
 <br />
@@ -22,85 +17,6 @@
 * Application Binary Interface
    > [{"constant":true,"inputs":[],"name":"name","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_spender","type":"address"},{"name":"_amount","type":"uint256"}],"name":"approve","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"totalSupply","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_from","type":"address"},{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"decimals","outputs":[{"name":"","type":"uint8"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"}],"name":"balanceOf","outputs":[{"name":"balance","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"wavesAddress","type":"string"},{"name":"amount","type":"uint256"}],"name":"moveToWaves","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"symbol","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transfer","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"},{"name":"_spender","type":"address"}],"name":"allowance","outputs":[{"name":"remaining","type":"uint256"}],"payable":false,"type":"function"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":false,"name":"wavesAddress","type":"string"},{"indexed":false,"name":"amount","type":"uint256"}],"name":"WavesTransfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_owner","type":"address"},{"indexed":true,"name":"_spender","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Approval","type":"event"}]
 * Note that this token can be moved between the Ethereum blockchain (this contract) and the Waves blockchain (asset id [`FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof`](http://wavesexplorer.com/tx/FLbGXzrpqkvucZqsHDcNxePTkh2ChmEi4GdBfDRRJVof)). See https://blockswap.incentloyalty.com/ for further information.
-
-<br />
-
----
-
-## How To Watch The Token Contract In Ethereum Wallet / Mist
-
-In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH CONTRACT** to open the **Watch contract** window. Then:
-* Under **CONTRACT NAME**, enter `INC`
-* Under **CONTRACT ADDRESS**, enter `0x3ff8c78e266395d08f41ef1631391f0050d48081`
-* Copy the Application Binary Interface below and paste it into the **JSON INTERFACE** text box
-
-  > [{"constant":true,"inputs":[],"name":"name","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_spender","type":"address"},{"name":"_amount","type":"uint256"}],"name":"approve","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"totalSupply","outputs":[{"name":"totalSupply","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_from","type":"address"},{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transferFrom","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"decimals","outputs":[{"name":"","type":"uint8"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"}],"name":"balanceOf","outputs":[{"name":"balance","type":"uint256"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"wavesAddress","type":"string"},{"name":"amount","type":"uint256"}],"name":"moveToWaves","outputs":[],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"owner","outputs":[{"name":"","type":"address"}],"payable":false,"type":"function"},{"constant":true,"inputs":[],"name":"symbol","outputs":[{"name":"","type":"string"}],"payable":false,"type":"function"},{"constant":false,"inputs":[{"name":"_to","type":"address"},{"name":"_amount","type":"uint256"}],"name":"transfer","outputs":[{"name":"success","type":"bool"}],"payable":false,"type":"function"},{"constant":true,"inputs":[{"name":"_owner","type":"address"},{"name":"_spender","type":"address"}],"name":"allowance","outputs":[{"name":"remaining","type":"uint256"}],"payable":false,"type":"function"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":false,"name":"wavesAddress","type":"string"},{"indexed":false,"name":"amount","type":"uint256"}],"name":"WavesTransfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_from","type":"address"},{"indexed":true,"name":"_to","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Transfer","type":"event"},{"anonymous":false,"inputs":[{"indexed":true,"name":"_owner","type":"address"},{"indexed":true,"name":"_spender","type":"address"},{"indexed":false,"name":"_value","type":"uint256"}],"name":"Approval","type":"event"}]
-
-* Click **OK**
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/INCWatchContract.png)
-
-<br />
-
----
-
-## How To Watch The Token In Ethereum Wallet / Mist
-
-In Ethereum Wallet / Mist, select the **CONTRACTS** tab and click **WATCH TOKEN** to open the **Add token** window. Then:
-* Under **TOKEN CONTRACT ADDRESS**, enter `0x3ff8c78e266395d08f41ef1631391f0050d48081`. The additional fields should automatically be filled in.
-* Click **OK**
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/INCWatchToken.png)
-
-<br />
-
----
-
-## How To Check Your Token Balance In Ethereum Wallet / Mist
-
-[Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `INC` contract
-* Click on **SHOW CONTRACT INFO**
-* In the **READ FROM CONTRACT** section and under **Balance of**:
- * Enter the address you want to check the token balance of
- * The token balance will be displayed in the Natural Units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/INCCheckTokenBalance.png)
-
-<br />
-
----
-
-## How To Transfer Your Tokens In Ethereum Wallet / Mist
-
-[Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `INC` contract
-* Click on **SHOW CONTRACT INFO**
-* In the **WRITE TO CONTRACT** section and under **Select function**:
- * Select the **Transfer** function
- * Under **to**, enter the address you want to transfer the token to
- * Under **value**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
- * Under **Execute from**, select the account you want to transfer your tokens from
- * Click on **Execute**, then confirm your transaction
-
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/INCTransferTokens.png)
-
-<br />
-
----
-
-## How To Move Your Tokens To The Waves Blockchain In Ethereum Wallet / Mist
-
-[Watch The Token Contract](#how-to-watch-the-token-contract-in-ethereum-wallet--mist), then:
-* Click on the `INC` contract
-* Click on **SHOW CONTRACT INFO**
-* In the **WRITE TO CONTRACT** section and under **Select function**:
- * Select the **Move To Waves** function
- * Under **Waves address**, enter the correct Waves address you want to transfer the token to
- * Under **Amount**, enter the amount of tokens you want to transfer. This amount needs to be specified in the natural units with 8 decimal places, e.g., 123000000 is 123000000 / 1e8 = 1.23 token units
- * Under **Execute from**, select the account you want to transfer your tokens from
- * Click on **Execute**, then confirm your transaction
-  ![](https://github.com/bokkypoobah/TokenTrader/blob/master/doc/images/INCMoveToWaves.png)
 
 <br />
 

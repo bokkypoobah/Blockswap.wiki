@@ -12,6 +12,7 @@
 * Symbol: `INC`
 * Name: `Incent`
 * Ethereum address: [0x3ff8c78e266395d08f41ef1631391f0050d48081](https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081)
+* Ethereum token explorer: https://etherscan.io/token/0x3ff8c78e266395d08f41ef1631391f0050d48081
 * Decimal places: `8`
 * Total supply: `46,016,625`
 * Application Binary Interface

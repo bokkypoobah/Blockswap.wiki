@@ -113,7 +113,7 @@ Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) toke
 
 ## Check Your Token Balance
 
-### EtherScan.io
+### Check Your Token Balance On EtherScan.io
 
 You can view your token balance by entering your token contract address in https://etherscan.io/token-search then clicking on the Search button:
 

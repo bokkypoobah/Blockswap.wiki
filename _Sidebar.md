@@ -7,6 +7,9 @@ Blockswap Tokens
 
 [Ethereum Wallets](Ethereum-Wallets)
 * [The Wallets](Ethereum-Wallets#the-wallets)
+  * [Ethereum Wallet / Mist](Ethereum-Wallets#ethereum-wallet--mist)
+  * [Parity](Ethereum-Wallets#parity)
+  * [MyEtherWallet](Ethereum-Wallets#myetherwallet)
 * [Watching Token Contract](Ethereum-Wallets#watching-token-contract)
 * [Watching Token](Ethereum-Wallets#watching-token)
 * [Checking Your Token Balance](Ethereum-Wallets#checking-your-token-balance)

@@ -42,7 +42,7 @@ Installation URL: https://parity.io/parity.html
 
 <br />
 
-## MyEtherWallet
+### MyEtherWallet
 
 Web URL: https://www.myetherwallet.com
 

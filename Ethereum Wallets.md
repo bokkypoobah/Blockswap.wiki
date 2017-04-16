@@ -7,6 +7,8 @@ This page contains the information required to interact with the Blockswap token
 
 If you would like to use a hardware wallet, consider the Ledger Nano S which integrates with Ethereum Wallet / Mist and MyEtherWallet. The Ledger Nano S also integrates with Parity, but currently only allows access to the first derived account. For further information see [Using The Ledger Nano S With MyEtherWallet, Go Ethereum and Parity, Without Chrome](https://www.bokconsulting.com.au/blog/using-the-ledger-nano-s-with-myetherwallet-go-ethereum-and-parity-without-chrome/).
 
+See [Accounts, Addresses, Public And Private Keys, And Tokens](https://theethereum.wiki/w/index.php/Accounts,_Addresses,_Public_And_Private_Keys,_And_Tokens) for further information.
+
 <br />
 
 <hr />
@@ -42,11 +44,21 @@ If you find that your Ethereum Wallet / Mist is synching very slowly, see [Ether
 
 Installation URL: https://parity.io/parity.html
 
+The Parity wallet is an Ethereum node client written in Rust and is faster to sync compared to Ethereum Wallet / Mist. 
+
+Run the Parity application with the `--warp` command line parameter for a quick (not a full archive) sync of the Ethereum blockchain.
+
+When the Parity wallet has synced the blockchain, you can browse the wallet UI by browsing http://localhost:8080 .
+
+Alternatively, you can run Parity with the `--geth` command line parameter and use Ethereum Wallet / Mist as your front-end GUI. 
+
 <br />
 
 ### MyEtherWallet
 
 Web URL: https://www.myetherwallet.com
+
+MyEtherWallet is a client-side JavaScript web wallet. There is no syncing required to use this wallet. To access your accounts, you will have to upload your JSON account file and unlock your account by supplying your password.
 
 <br />
 

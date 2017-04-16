@@ -21,6 +21,7 @@ See [Accounts, Addresses, Public And Private Keys, And Tokens](https://theethere
 * [Watch Token](#watch-token)
 * [Check Your Token Balance](#check-your-token-balance)
   * [Check Your Token Balance On EtherScan.io](#check-your-token-balance-on-etherscanio)
+  * [Check Your Token Balance In Ethereum Wallet / Mist]()
 * [Transfer Your Tokens](#transfer-your-tokens)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
 
@@ -82,11 +83,11 @@ Watch your token contract in your wallet by entering your token contract address
 * Click **OK**
 
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
-![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchContract.png)
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContract.png)
 
 Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a natural number, so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
 
-![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchContractBalanceOfAndFunctions.png)
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContractBalanceOfAndFunctions.png)
 
 <br />
 
@@ -106,7 +107,7 @@ Watch your token in your wallet by entering your token address in your wallet. T
 * Click **OK**
  
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token:
-![](https://github.com/bokkypoobah/Blockswap/blob/master/images/INCWatchToken.png)
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchToken.png)
 
 <br />
 
@@ -132,9 +133,18 @@ You can then enter your account address in the Filter By field and clicking on t
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EtherScanERC20AccountBalance.png)
 
+
 <br />
 
-### Ethereum Wallet / Mist, Parity and MyEtherWallet
+### Check Your Token Balance In Ethereum Wallet / Mist
+
+Once you [Watch Token](#watch-token), your token balance will be shown next to your account as follows:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchToken.png)
+
+<br />
+
+### Parity and MyEtherWallet
 
 Once you [Watch Token](#watch-token), your token balance will be shown next to your account.
 

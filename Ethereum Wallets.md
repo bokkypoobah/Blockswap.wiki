@@ -115,7 +115,23 @@ Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) toke
 
 ### EtherScan.io
 
-You can view your token balance by entering your token contract address in https://etherscan.io/token-search then clicking on the Search button. Then click on the token address listed. You can then enter your account address in the Filter By field and clicking on the Apply button.
+You can view your token balance by entering your token contract address in https://etherscan.io/token-search then clicking on the Search button:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EtherScanERC20Search.png)
+
+Then click on the token address listed:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EtherScanERC20Found.png)
+
+You can then see the token information:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EtherScanERC20View.png)
+
+You can then enter your account address in the Filter By field and clicking on the Apply button:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EtherScanERC20AccountBalance.png)
+
+<br />
 
 ### Ethereum Wallet / Mist, Parity and MyEtherWallet
 

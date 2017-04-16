@@ -140,7 +140,7 @@ You can then enter your account address in the Filter By field and clicking on t
 
 Once you [Watch Token](#watch-token), your token balance will be shown next to your account as follows:
 
-![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContractBalanceOfAndFunctions.png)
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletAccountTokenBalance.png)
 
 <br />
 

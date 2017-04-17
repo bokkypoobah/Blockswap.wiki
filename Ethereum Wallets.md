@@ -34,6 +34,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
   * [Check Your Token Balance In MyEtherWallet](#check-your-token-balance-in-myetherwallet)
 * [Transfer Your Tokens](#transfer-your-tokens)
   * [Transfer Your Tokens In Ethereum Wallet / Mist](#transfer-your-tokens-in-ethereum-wallet--mist)
+  * [Transfer Your Tokens In Parity](#transfer-your-tokens-in-parity)
   * [Transfer Your Tokens In MyEtherWallet](#transfer-your-tokens-in-myetherwallet)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
   * [Move Your Tokens To Waves In Ethereum Wallet / Mist](#move-your-tokens-to-waves-in-ethereum-wallet--mist)
@@ -265,6 +266,22 @@ Once you [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet), your tok
 
 <br />
 
+### Transfer Your Tokens In Parity
+
+If I have not already registered your token in the Parity registry, [Watch Token In Parity](#watch-token-in-parity). In the **ACCOUNTS** tab, Select the account you want to transfer your tokens from:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCAccountTokenBalance.png)
+
+Click on **-> TRANSFER**, then:
+
+* Select your token under the **type of token transfer** field
+* Enter the *destination address* under the **recipient address** field
+* Enter the *amount* under the **amount to transfer** field. Note that this amount is entered as the number of tokens - you do **NOT** have to multiply this number by 10^{token decimal places}
+* Click **SEND**, then enter your password and click **CONFIRM REQUEST**
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCTransfer.png)
+
+<br />
 ### Transfer Your Tokens In MyEtherWallet
 
 [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet), then:

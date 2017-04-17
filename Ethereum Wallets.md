@@ -282,6 +282,7 @@ Click on **-> TRANSFER**, then:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCTransfer.png)
 
 <br />
+
 ### Transfer Your Tokens In MyEtherWallet
 
 [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet), then:

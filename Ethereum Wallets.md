@@ -231,7 +231,7 @@ Once you [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet), your tok
 * Enter the *destination address* under the **To Address** field
 * Select the *token symbol* from the drop down list to the right of the **Amount to Send** field
 * Enter the *amount* under the **Amount to Send** field. Note that this amount is entered as the number of tokens - you do **NOT** have to multiply this number by 10^{token decimal places}
-* Click **Generate Transaction**
+* Click **Generate Transaction**, then click on **Send Transaction**
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCTransferTokens.png)
 

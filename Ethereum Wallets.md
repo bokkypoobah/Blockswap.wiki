@@ -28,6 +28,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
 * [Check Your Token Balance](#check-your-token-balance)
   * [Check Your Token Balance On EtherScan.io](#check-your-token-balance-on-etherscanio)
   * [Check Your Token Balance In Ethereum Wallet / Mist](#check-your-token-balance-in-ethereum-wallet--mist)
+  * [Check Your Token Balance In MyEtherWallet](#check-your-token-balance-in-myetherwallet)
 * [Transfer Your Tokens](#transfer-your-tokens)
   * [Transfer Your Tokens In Ethereum Wallet / Mist](#transfer-your-tokens-in-ethereum-wallet--mist)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
@@ -146,9 +147,8 @@ Watch your token in your wallet by entering your token address in your wallet. T
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchToken.png)
 
-Your token balance is now automatically displayed for your account: 
+Your token balance is now automatically displayed for your account:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchTokenAccountBalance.png)
-
 
 <br />
 
@@ -185,9 +185,17 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 
 <br />
 
-### Parity and MyEtherWallet
+### Parity
 
 Once you [Watch Token](#watch-token), your token balance will be shown next to your account.
+
+<br />
+
+### Check Your Token Balance In MyEtherWallet
+
+Once you [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet), your token balance is now automatically displayed for your account:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchTokenAccountBalance.png)
 
 <br />
 

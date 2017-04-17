@@ -108,7 +108,7 @@ Click on the contract you have just watched. You can enter an address in the **B
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchContract.png)
 
-* When you click on **Access**, you can then **Select a function** as shown below:
+When you click on **Access**, you can then **Select a function** as shown below:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchContractFunctions.png)
  
 <br />
@@ -185,9 +185,9 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 * Select the token contract you have watched.
 * Select the *Transfer* function under the **Select function** field
 * Enter the *destination address* under the **to** field
-* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}.
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
 * Select the *source account* under the **Execute from** field
-* Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount.
+* Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCTransfer.png)
 
@@ -207,8 +207,22 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 * Select the token contract you have watched.
 * Select the *Move To Waves* function under the **Select function** field
 * Enter the *destination waves address* under the **Waves address** field
-* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}.
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
 * Select the *source account* under the **Execute from** field
-* Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount.
+* Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCMoveToWaves.png)
+
+<br />
+
+### Move Your Tokens To Waves In MyEtherWallet
+
+[Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet), then:
+
+* Select the **moveToWaves** function
+* Enter the **destination waves address* under the **wavesAddress* field
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
+* Access your wallet by (normally) selecting **Keystore File (UTC / JSON)**, uploading your JSON file and entering your password
+* Click on **Write** and confirm your transaction
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCMoveToWaves.png)

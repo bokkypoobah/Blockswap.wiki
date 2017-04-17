@@ -23,6 +23,8 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
   * [Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist)
   * [Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet)
 * [Watch Token](#watch-token)
+  * [Watch Token In Ethereum Wallet / Mist](#watch-token-in-ethereum-wallet--mist)
+  * [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet)
 * [Check Your Token Balance](#check-your-token-balance)
   * [Check Your Token Balance On EtherScan.io](#check-your-token-balance-on-etherscanio)
   * [Check Your Token Balance In Ethereum Wallet / Mist](#check-your-token-balance-in-ethereum-wallet--mist)
@@ -30,6 +32,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
   * [Transfer Your Tokens In Ethereum Wallet / Mist](#transfer-your-tokens-in-ethereum-wallet--mist)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
   * [Move Your Tokens To Waves In Ethereum Wallet / Mist](#move-your-tokens-to-waves-in-ethereum-wallet--mist)
+  * [Move Your Tokens To Waves In MyEtherWallet](#move-your-tokens-to-waves-in-myetherwallet)
 
 <br />
 
@@ -132,6 +135,23 @@ Watch your token in your wallet by entering your token address in your wallet. T
 
 <br />
 
+### Watch Token In MyEtherWallet
+
+* Navigate to https://myetherwallet.com/#view-wallet-info
+* Select the **View Wallet Info** tab on the top menu
+* Enter the token *contract address* under the **Address** field
+* Enter the token *symbol* under the **Token Symbol** field
+* Enter the token *decimal places* under the **Decimals** field
+* Click **Save**
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchToken.png)
+
+Your token balance is now automatically displayed for your account: 
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchTokenAccountBalance.png)
+
+
+<br />
+
 <hr />
 
 ## Check Your Token Balance
@@ -179,7 +199,7 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 
 ### Transfer Your Tokens In Ethereum Wallet / Mist
 
-[Watch Token Contract](#watch-token-contract), then:
+[Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist), then:
 
 * Select the **CONTRACTS** tab on the top right
 * Select the token contract you have watched.
@@ -201,7 +221,7 @@ Once you [Watch Token](#watch-token), your token balance will be shown next to y
 
 ### Move Your Tokens To Waves In Ethereum Wallet / Mist
 
-[Watch Token Contract](#watch-token-contract), then:
+[Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist), then:
 
 * Select the **CONTRACTS** tab on the top right
 * Select the token contract you have watched.

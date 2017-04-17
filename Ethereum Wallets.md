@@ -9,7 +9,7 @@ If you would like to use a hardware wallet, consider the Ledger Nano S which int
 
 See [Accounts, Addresses, Public And Private Keys, And Tokens](https://theethereum.wiki/w/index.php/Accounts,_Addresses,_Public_And_Private_Keys,_And_Tokens) for further information.
 
-This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the example screens.
+This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the example screens. Replace the contract address, decimal places and Application Binary Interface with the appropriate settings for the token you are intending to use.
 
 
 <br />
@@ -21,6 +21,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
 * [The Wallets](Ethereum-Wallets#the-wallets)
 * [Watch Token Contract](#watch-token-contract)
   * [Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist)
+  * [Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet)
 * [Watch Token](#watch-token)
 * [Check Your Token Balance](#check-your-token-balance)
   * [Check Your Token Balance On EtherScan.io](#check-your-token-balance-on-etherscanio)
@@ -93,6 +94,19 @@ Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) toke
 Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a natural number, so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContractBalanceOfAndFunctions.png)
+
+<br />
+
+### Watch Token Contract In MyEtherWallet
+
+* Navigate to https://myetherwallet.com/#contracts
+* Select the **Contracts** tab on the top menu
+* Enter the token *contract address* in the **Contract Address** field
+* Enter the token's *Application Binary Interface* in the box under the **ABI / JSON Interface** label
+* Click **Access**
+
+Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchContract.png)
 
 <br />
 

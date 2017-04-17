@@ -21,6 +21,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
 * [The Wallets](Ethereum-Wallets#the-wallets)
 * [Watch Token Contract](#watch-token-contract)
   * [Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist)
+  * [Watch Token Contract In Parity](#watch-token-contract-in-parity)
   * [Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet)
 * [Watch Token](#watch-token)
   * [Watch Token In Ethereum Wallet / Mist](#watch-token-in-ethereum-wallet--mist)

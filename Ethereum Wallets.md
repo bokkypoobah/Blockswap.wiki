@@ -38,6 +38,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
   * [Transfer Your Tokens In MyEtherWallet](#transfer-your-tokens-in-myetherwallet)
 * [Move Your Tokens To Waves](#move-your-tokens-to-waves)
   * [Move Your Tokens To Waves In Ethereum Wallet / Mist](#move-your-tokens-to-waves-in-ethereum-wallet--mist)
+  * [Move Your Tokens To Waves In Parity](#move-your-tokens-to-waves-in-parity)
   * [Move Your Tokens To Waves In MyEtherWallet](#move-your-tokens-to-waves-in-myetherwallet)
 
 <br />
@@ -320,12 +321,27 @@ Click on **-> TRANSFER**, then:
 
 <br />
 
+### Move Your Tokens To Waves In Parity
+
+[Watch Token Contract In Parity](#watch-token-contract-in-parity), then:
+
+* In the **CONTRACTS** menu, select your token contract
+* Click **EXECUTE**
+* Select the **moveToWaves** under the **function to execute** field
+* Enter the **destination waves address* under the **wavesAddress** field
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
+* Click on **POST TRANSACTION**, then enter your password and click **CONFIRM REQUEST**
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCMoveToWaves.png)
+
+<br />
+
 ### Move Your Tokens To Waves In MyEtherWallet
 
 [Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet), then:
 
 * Select the **moveToWaves** function
-* Enter the **destination waves address* under the **wavesAddress* field
+* Enter the **destination waves address* under the **wavesAddress** field
 * Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
 * Access your wallet by (normally) selecting **Keystore File (UTC / JSON)**, uploading your JSON file and entering your password
 * Click on **Write** and confirm your transaction

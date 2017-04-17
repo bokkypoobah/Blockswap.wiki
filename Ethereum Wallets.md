@@ -108,6 +108,9 @@ Click on the contract you have just watched. You can enter an address in the **B
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchContract.png)
 
+* When you click on **Access**, you can then **Select a function** as shown below:
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/MyEtherWalletINCWatchContractFunctions.png)
+ 
 <br />
 
 <hr />

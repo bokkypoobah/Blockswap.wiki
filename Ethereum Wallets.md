@@ -102,6 +102,28 @@ Click on the contract you have just watched. You can enter an address in the **B
 
 <br />
 
+### Watch Token Contract In Parity
+
+* Navigate to http://localhost:8080
+* Select the **CONTRACTS** tab in the top menu
+* Click on the **+ WATCH** menu
+* Select **Custom Contract**
+* Click on **-> Next**
+* Enter the *contract address* under the **network address** field
+* Enter the token *contract symbol* under the **contract name** field
+* Enter the token *contract name* under the **(optional) contract description** field
+* Enter the token's *Application Binary Interface* in the box under the **contract abi** label
+* Click **+ ADD CONTRACT**
+
+Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCWatchContract.png)
+
+Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a natural number, so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
+
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContractBalanceOfAndFunctions.png)
+
+<br />
+
 ### Watch Token Contract In MyEtherWallet
 
 * Navigate to https://myetherwallet.com/#contracts

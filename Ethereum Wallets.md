@@ -25,6 +25,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
   * [Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet)
 * [Watch Token](#watch-token)
   * [Watch Token In Ethereum Wallet / Mist](#watch-token-in-ethereum-wallet--mist)
+  * [Watch Token In Parity](#watch-token-in-parity)
   * [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet)
 * [Check Your Token Balance](#check-your-token-balance)
   * [Check Your Token Balance On EtherScan.io](#check-your-token-balance-on-etherscanio)
@@ -119,10 +120,6 @@ Click on the contract you have just watched. You can enter an address in the **B
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCWatchContract.png)
 
-Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a natural number, so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
-
-![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContractBalanceOfAndFunctions.png)
-
 <br />
 
 ### Watch Token Contract In MyEtherWallet
@@ -157,6 +154,26 @@ Watch your token in your wallet by entering your token address in your wallet. T
 * Click **OK**
  
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchToken.png)
+
+<br />
+
+### Watch Token In Parity
+
+You should not have to enter the Watch Token information in Parity as I have already registered the token in the Parity token registry. But if you want to watch an unregistered token, then:
+
+* Navigate to http://localhost:8080
+* Select the **CONTRACTS** tab in the top menu
+* Click on the **+ WATCH** menu
+* Select **Token**
+* Click on **-> Next**
+* Enter the *contract address* under the **network address** field
+* Enter the token *contract symbol* under the **contract name** field
+* Enter the token *contract name* under the **(optional) contract description** field
+* Enter the token's *Application Binary Interface* in the box under the **contract abi** label
+* Click **+ ADD CONTRACT**
+
+Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
+![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCWatchToken.png)
 
 <br />
 

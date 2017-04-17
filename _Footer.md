@@ -1,0 +1,1 @@
+Blockswap, (c) Incent Loyalty Pty Ltd and Bok Consulting Pty Ltd 2017

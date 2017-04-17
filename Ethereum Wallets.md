@@ -328,7 +328,7 @@ Click on **-> TRANSFER**, then:
 * In the **CONTRACTS** menu, select your token contract
 * Click **EXECUTE**
 * Select the **moveToWaves** under the **function to execute** field
-* Enter the **destination waves address* under the **wavesAddress** field
+* Enter the *destination waves address* under the **wavesAddress** field
 * Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
 * Click on **POST TRANSACTION**, then enter your password and click **CONFIRM REQUEST**
 
@@ -341,7 +341,7 @@ Click on **-> TRANSFER**, then:
 [Watch Token Contract In MyEtherWallet](#watch-token-contract-in-myetherwallet), then:
 
 * Select the **moveToWaves** function
-* Enter the **destination waves address* under the **wavesAddress** field
+* Enter the *destination waves address* under the **wavesAddress** field
 * Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
 * Access your wallet by (normally) selecting **Keystore File (UTC / JSON)**, uploading your JSON file and entering your password
 * Click on **Write** and confirm your transaction

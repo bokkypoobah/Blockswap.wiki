@@ -259,7 +259,7 @@ Once you [Watch Token In MyEtherWallet](#watch-token-in-myetherwallet), your tok
 * Select the token contract you have watched.
 * Select the *Transfer* function under the **Select function** field
 * Enter the *destination address* under the **to** field
-* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a [natural number](Home#blockswap-dual-waves--ethereum-tokens), so this is the number of tokens multiplied by 10^{token decimal places}
 * Select the *source account* under the **Execute from** field
 * Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount
 
@@ -313,7 +313,7 @@ Click on **-> TRANSFER**, then:
 * Select the token contract you have watched.
 * Select the *Move To Waves* function under the **Select function** field
 * Enter the *destination waves address* under the **Waves address** field
-* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a [natural number](Home#blockswap-dual-waves--ethereum-tokens), so this is the number of tokens multiplied by 10^{token decimal places}
 * Select the *source account* under the **Execute from** field
 * Click **EXECUTE** and confirm your transaction with your password. If this does not work, try increasing the gas amount
 
@@ -329,7 +329,7 @@ Click on **-> TRANSFER**, then:
 * Click **EXECUTE**
 * Select the **moveToWaves** under the **function to execute** field
 * Enter the *destination waves address* under the **wavesAddress** field
-* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a [natural number](Home#blockswap-dual-waves--ethereum-tokens), so this is the number of tokens multiplied by 10^{token decimal places}
 * Click on **POST TRANSACTION**, then enter your password and click **CONFIRM REQUEST**
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/ParityINCMoveToWaves.png)
@@ -342,7 +342,7 @@ Click on **-> TRANSFER**, then:
 
 * Select the **moveToWaves** function
 * Enter the *destination waves address* under the **wavesAddress** field
-* Enter the *amount* under the **amount** field. Note that the amount is entered as a natural number, so this is the number of tokens multiplied by 10^{token decimal places}
+* Enter the *amount* under the **amount** field. Note that the amount is entered as a [natural number](Home#blockswap-dual-waves--ethereum-tokens), so this is the number of tokens multiplied by 10^{token decimal places}
 * Access your wallet by (normally) selecting **Keystore File (UTC / JSON)**, uploading your JSON file and entering your password
 * Click on **Write** and confirm your transaction
 

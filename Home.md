@@ -4,6 +4,10 @@ This wiki contains the information about the dual blockchain tokens that can be 
 
 [Blockswap](https://blockswap.incentloyalty.com/) is a system developed by Incent Loyalty Pty Ltd and Bok Consulting Pty Ltd. 
 
+<br />
+
+<hr />
+
 ## Blockswap Dual Waves / Ethereum Tokens
 
 The list of tokens can be swapped between the Waves and Ethereum blockchains are listed below:
@@ -19,6 +23,8 @@ Code <br /> Name | Ethereum Address <br /> Waves Asset Id | Decimal <br /> Place
 Note: The **natural number** unit multiplier is 10^{decimal places}. So 1.23 INC is 123,000,000 in the natural units.
 
 <br />
+
+<hr />
 
 ## Ethereum Wallets
 

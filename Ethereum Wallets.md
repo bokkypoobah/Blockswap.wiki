@@ -101,7 +101,7 @@ Watch your token contract in your wallet by entering your token contract address
 Here is a screenshot of watching the [INC ‐ Incent](INC-%E2%80%90-Incent) token contract:
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContract.png)
 
-Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a natural number, so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
+Click on the contract you have just watched. You can enter an address in the **Balance of** field to check your account's token balance. Note that the balance is displayed as a [natural number](Home#blockswap-dual-waves--ethereum-tokens), so you will have to divide this number by 10^{token decimal places}. You can also see the functions that you can execute:
 
 ![](https://github.com/bokkypoobah/Blockswap/blob/master/images/EthereumWalletINCWatchContractBalanceOfAndFunctions.png)
 

@@ -18,7 +18,11 @@ Code <br /> Name | Ethereum Address <br /> Waves Asset Id | Decimal <br /> Place
 
 Note: The **natural number** unit multiplier is 10^{decimal places}. So 1.23 INC is 123,000,000 in the natural units.
 
-Instructions using different [Ethereum Wallets](Ethereum-Wallets) are provided to:
+<br />
+
+## Ethereum Wallets
+
+Instructions using different [Ethereum Wallets](Ethereum-Wallets) with these dual-blockchain tokens are provided to:
 
 * [Watch Token Contract](Ethereum-Wallets#watch-token-contract)
 * [Watch Token](Ethereum-Wallets#watch-token)

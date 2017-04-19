@@ -12,7 +12,8 @@
 * Symbol: `WAV`
 * Name: `Waves Token`
 * Ethereum address: [0xe57a41170f18fab3248d623f06bd92b32260fae2](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2)
-* Ethereum token explorer: [0xe57a41170f18fab3248d623f06bd92b32260fae2](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2)
+* EtherScan token explorer: [0xe57a41170f18fab3248d623f06bd92b32260fae2](https://etherscan.io/token/0xe57a41170f18fab3248d623f06bd92b32260fae2)
+* Ethplorer token explorer: [0xe57a41170f18fab3248d623f06bd92b32260fae2](https://ethplorer.io/address/0xe57a41170f18fab3248d623f06bd92b32260fae2)
 * Decimal places: `8`
 * Natural number multiplier: `10^8` . 1.23 WAV is 123,000,000 in the natural units.
 * Total supply: `100,000,000`

@@ -12,7 +12,8 @@
 * Symbol: `WBC`
 * Name: `Waves Bitcoin Token`
 * Ethereum address: [0x6f4024e5549bfda253d0997adb228bfeaac9b204](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204)
-* Ethereum token explorer: [0x6f4024e5549bfda253d0997adb228bfeaac9b204](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204)
+* EtherScan token explorer: [0x6f4024e5549bfda253d0997adb228bfeaac9b204](https://etherscan.io/token/0x6f4024e5549bfda253d0997adb228bfeaac9b204)
+* Ethplorer token explorer: [0x6f4024e5549bfda253d0997adb228bfeaac9b204](https://ethplorer.io/address/0x6f4024e5549bfda253d0997adb228bfeaac9b204)
 * Decimal places: `8`
 * Natural number multiplier: `10^8` . 1.23 WBC is 123,000,000 in the natural units.
 * Total supply: `21,000,000`

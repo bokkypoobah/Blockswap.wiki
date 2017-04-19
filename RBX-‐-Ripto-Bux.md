@@ -12,7 +12,8 @@
 * Symbol: `RBX`
 * Name: `Ripto Bux`
 * Ethereum address: [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
-* Ethereum token explorer: [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
+* EtherScan token explorer: [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://etherscan.io/token/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
+* Ethplorer token explorer: [0x74aca0f1a40f7e0f3845dadf52c65060de7749af](https://ethplorer.io/address/0x74aca0f1a40f7e0f3845dadf52c65060de7749af)
 * Decimal places: `8`
 * Natural number multiplier: `10^8` . 1.23 RBX is 123,000,000 in the natural units.
 * Total supply: `1,000,000,000`

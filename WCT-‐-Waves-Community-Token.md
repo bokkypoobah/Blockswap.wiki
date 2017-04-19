@@ -12,7 +12,8 @@
 * Symbol: `WCT`
 * Name: `Waves Community Token`
 * Ethereum address: [0x9453be6Fd512C7d4C97658F856c863BDc88496f3](https://etherscan.io/token/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
-* Ethereum token explorer: [0x9453be6Fd512C7d4C97658F856c863BDc88496f3](https://etherscan.io/token/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
+* EtherScan token explorer: [0x9453be6Fd512C7d4C97658F856c863BDc88496f3](https://etherscan.io/token/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
+* Ethplorer token explorer: [0x9453be6Fd512C7d4C97658F856c863BDc88496f3](https://ethplorer.io/address/0x9453be6Fd512C7d4C97658F856c863BDc88496f3)
 * Decimal places: `2`
 * Natural number multiplier: `10^2` . 1.23 WCT is 123 in the natural units.
 * Total supply: `10,000,000`

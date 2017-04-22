@@ -22,7 +22,7 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
   * [Ethereum Wallet / Mist](#ethereum-wallet--mist)
   * [Parity](#parity)
   * [MyEtherWallet](#myetherwallet)
-* [Ethereum Gas](ethereum-gas)
+* [Ethereum Gas](#ethereum-gas)
 * [Watch Token Contract](#watch-token-contract)
   * [Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist)
   * [Watch Token Contract In Parity](#watch-token-contract-in-parity)

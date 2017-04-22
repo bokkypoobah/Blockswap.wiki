@@ -18,7 +18,11 @@ This page will use the [INC ‐ Incent](INC-%E2%80%90-Incent) token for the exam
 
 **Table of contents**
 
-* [The Wallets](Ethereum-Wallets#the-wallets)
+* [The Wallets](#the-wallets)
+  * [Ethereum Wallet / Mist](#ethereum-wallet--mist)
+  * [Parity](#parity)
+  * [MyEtherWallet](#myetherwallet)
+* [Ethereum Gas](ethereum-gas)
 * [Watch Token Contract](#watch-token-contract)
   * [Watch Token Contract In Ethereum Wallet / Mist](#watch-token-contract-in-ethereum-wallet--mist)
   * [Watch Token Contract In Parity](#watch-token-contract-in-parity)
@@ -78,6 +82,14 @@ Alternatively, you can run Parity with the `--geth` command line parameter and u
 Web URL: https://www.myetherwallet.com
 
 MyEtherWallet is a client-side JavaScript web wallet. There is no syncing required to use this wallet. To access your accounts, you will have to upload your JSON account file and unlock your account by supplying your password.
+
+<br />
+
+### Ethereum Gas
+
+Note that your transactions on the Ethereum network require ethers to pay for the gas (transaction fee). Your account will need a non-zero ether balance for tokens to be sent from the account.
+
+You may find some of your transactions failing due to an "Out of gas" error. Try increasing the amount of gas sent with the transaction. You will find this setting on the advanced configuration or final confirmation stage of sending the transaction. 
 
 <br />
 

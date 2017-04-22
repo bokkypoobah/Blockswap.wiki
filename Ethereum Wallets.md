@@ -85,7 +85,9 @@ MyEtherWallet is a client-side JavaScript web wallet. There is no syncing requir
 
 <br />
 
-### Ethereum Gas
+<hr />
+
+## Ethereum Gas
 
 Note that your transactions on the Ethereum network require ethers to pay for the gas (transaction fee). Your account will need a non-zero ether balance for tokens to be sent from the account.
 

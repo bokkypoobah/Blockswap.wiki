@@ -91,7 +91,16 @@ MyEtherWallet is a client-side JavaScript web wallet. There is no syncing requir
 
 Transactions on the Ethereum network require ethers to pay for the gas (transaction fee). Your account will need a non-zero ether balance for tokens to be sent from the account.
 
-You may find some of your transactions failing due to an "Out of gas" error. Try increasing the amount of gas sent with the transaction. You will find this setting on the advanced configuration or final confirmation stage of sending the transaction. 
+You may find some of your transactions failing due to an "Out of gas" error. There could be one of two reasons for this:
+
+* You have not supplied enough gas to pay for the transaction
+* Your contract execution is failing due to some other reason, e.g., insufficient tokens to send.
+
+If you are certain it is not due to the second reason above, try increasing the amount of gas sent with the transaction. You will find this setting on the advanced configuration or final confirmation stage of sending the transaction:
+
+* In Ethereum Wallet / Mist, there is a blue underlined gas amount in the final transaction sending page. You can click on this field and change the gas supplied if required.
+* In Parity, select **advanced sending options** to view the parameters to change the amount of gas you supply with the transaction.
+* In MyEtherWallet, modify the gas amount in the **Gas Limit** field in the Send Transaction page.
 
 <br />
 

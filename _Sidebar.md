@@ -10,6 +10,7 @@
   * [Ethereum Wallet / Mist](Ethereum-Wallets#ethereum-wallet--mist)
   * [Parity](Ethereum-Wallets#parity)
   * [MyEtherWallet](Ethereum-Wallets#myetherwallet)
+* [Ethereum Gas](Ethereum-Wallets#ethereum-gas)
 * [Watch Token Contract](Ethereum-Wallets#watch-token-contract)
 * [Watch Token](Ethereum-Wallets#watch-token)
 * [Check Your Token Balance](Ethereum-Wallets#check-your-token-balance)
